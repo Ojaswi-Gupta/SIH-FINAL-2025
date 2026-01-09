@@ -1,0 +1,32 @@
+# =====================
+# FRONTEND (Next.js)
+# =====================
+sih_frontend2025/node_modules/
+sih_frontend2025/.next/
+sih_frontend2025/.env*
+sih_frontend2025/.DS_Store
+
+# =====================
+# BACKEND (Python + Node)
+# =====================
+sih_backend2025/node_modules/
+sih_backend2025/venv/
+sih_backend2025/.venv/
+sih_backend2025/__pycache__/
+sih_backend2025/*.pyc
+sih_backend2025/.env
+sih_backend2025/.DS_Store
+
+# =====================
+# DATABASE / TEMP
+# =====================
+*.db
+tmp_audio/
+generated_audio/
+
+# =====================
+# OS / EDITOR
+# =====================
+.DS_Store
+desktop.ini
+

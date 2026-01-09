@@ -1,0 +1,43 @@
+.mapPageContainer {
+  width: 100%;
+  height: 100vh; /* CRITICAL: Makes the page container fill the full screen height */
+  display: flex;
+  flex-direction: column;
+  background-color: #111;
+  color: #fff;
+}
+
+.header {
+  padding: 1rem 2rem;
+  background-color: #222;
+  text-align: center;
+  border-bottom: 1px solid #444;
+  flex-shrink: 0; /* Prevents the header from shrinking */
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.header p {
+  margin: 0.5rem 0 0 0;
+  color: #aaa;
+}
+
+.mapContainer {
+  flex-grow: 1; /* CRITICAL: Makes the map container fill all remaining vertical space */
+  width: 100%;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-size: 2rem;
+  font-family: 'Space Grotesk', sans-serif;
+  background-color: #111;
+  color: #fff;
+}

@@ -1,0 +1,27 @@
+fastapi
+uvicorn
+pydantic
+passlib[bcrypt]
+python-multipart
+python-jose
+email-validator
+joblib
+pandas
+numpy
+gTTS
+openai
+openai-whisper 
+torch
+openai-whisper
+python-jose[cryptography] 
+passlib[bcrypt]
+
+SQLAlchemy  #ojas
+python-dotenv  #ojas
+bcrypt==3.2.0  #ojas
+tensorflow #ojas
+Pillow  #ojas
+twilio
+apscheduler
+deep-translator
+

@@ -1,0 +1,56 @@
+{
+    "aphids": {
+      "ml_name": "ചെടിപ്പേൻ",
+      "organic_solution": "Spray with a simple soap solution (1-2 teaspoons of mild soap per gallon of water). Introduce natural predators like ladybugs.",
+      "chemical_solution": "Apply insecticides containing Imidacloprid or Thiamethoxam for systemic control.",
+      "prevention_tips": "Regularly inspect the underside of leaves. Avoid over-fertilizing with nitrogen, which promotes lush growth that aphids love."
+    },
+    "armyworm": {
+      "ml_name": "ലദ്ദപ്പുഴു",
+      "organic_solution": "Spray a mixture of neem oil (5ml per liter of water) and garlic extract. Apply in the evening as larvae are most active at night.",
+      "chemical_solution": "Use pesticides containing Emamectin Benzoate 5% SG or Chlorantraniliprole 18.5% SC.",
+      "prevention_tips": "Use pheromone traps to monitor adult moth activity. Encourage natural predators like birds by providing perches in the field."
+    },
+    "beetle": {
+      "ml_name": "വണ്ട്",
+      "organic_solution": "Hand-pick beetles off plants in the early morning and drop them into soapy water. Apply beneficial nematodes to the soil to target larvae.",
+      "chemical_solution": "Use insecticides containing Bifenthrin or Carbaryl, especially for heavy infestations on adult beetles.",
+      "prevention_tips": "Practice crop rotation. Use floating row covers on young plants to prevent beetles from laying eggs."
+    },
+    "bollworm": {
+      "ml_name": "കായ്തുരപ്പൻ പുഴു",
+      "organic_solution": "Use HaNPV (Helicoverpa armigera Nuclear Polyhedrosis Virus) sprays. Plant trap crops like marigold on the borders of your main crop.",
+      "chemical_solution": "Apply treatments with Indoxacarb or Spinosad during the early larval stage for best results.",
+      "prevention_tips": "Deep summer ploughing after harvest can expose and kill dormant pupae in the soil."
+    },
+    "grasshopper": {
+      "ml_name": "പുൽച്ചാടി",
+      "organic_solution": "Apply a garlic spray or introduce natural predators like birds and spiders. Use a biological control agent like Nosema locustae.",
+      "chemical_solution": "For large swarms, sprays containing Cypermethrin or Malathion can be effective.",
+      "prevention_tips": "Till the soil in late summer or autumn to destroy egg pods. Keep areas bordering the crops free of weeds."
+    },
+    "mites": {
+      "ml_name": "മൈറ്റ്",
+      "organic_solution": "Spray plants with horticultural oil or neem oil, ensuring full coverage on the underside of leaves. Increase humidity for spider mites.",
+      "chemical_solution": "Use specific miticides containing Abamectin or Spiromesifen, as regular insecticides are often ineffective.",
+      "prevention_tips": "Keep plants well-watered to reduce stress, as mites prefer dry conditions. Regularly clean leaves with a jet of water."
+    },
+    "mosquito": {
+      "ml_name": "കൊതുക്",
+      "organic_solution": "For breeding sites, add BTI (Bacillus thuringiensis israelensis) dunks or granules to stagnant water. Plant mosquito-repellent plants like lemongrass and citronella.",
+      "chemical_solution": "ULV (Ultra Low Volume) fogging with pyrethroid insecticides can control adult mosquito populations in the area.",
+      "prevention_tips": "The most effective prevention is to eliminate all sources of standing or stagnant water where they breed."
+    },
+    "sawfly": {
+      "ml_name": "സോഫ്ലൈ",
+      "organic_solution": "Dislodge larvae from plants with a strong jet of water. Apply insecticidal soap or neem oil directly on the larvae.",
+      "chemical_solution": "Pesticides containing Spinosad or Permethrin are effective against sawfly larvae.",
+      "prevention_tips": "Regularly inspect plants, especially the underside of leaves, for clusters of eggs or larvae. Prune infested branches."
+    },
+    "stem_borer": {
+      "ml_name": "തണ്ടുതുരപ്പൻ പുഴു",
+      "organic_solution": "Release Trichogramma wasps at the beginning of the crop season. Apply neem seed cake to the soil.",
+      "chemical_solution": "Apply granules of Cartap Hydrochloride or Fipronil in the soil at the time of planting or sowing.",
+      "prevention_tips": "Destroy crop stubble and weeds after harvest, as they can host the pest. Practice timely planting of crops."
+    }
+  }

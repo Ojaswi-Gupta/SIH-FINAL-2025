@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated media
+app/generated_audio/
+
+# Local database
+test.db
+
+# IDE/Editor specific files
+.vscode/
+.idea/
